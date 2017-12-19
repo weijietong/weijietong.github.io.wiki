@@ -7,6 +7,8 @@ Welcome to the weijietong.github.io wiki!
 
 ## [JVM](JVM)
 
+## [Linux](Linux)
+
 ## [Drill](https://github.com/weijietong/drill/wiki)
 
 ## [Calcite](https://github.com/weijietong/calcite/wiki)
