@@ -9,7 +9,7 @@ configure java process with -XX:+PreserveFramePointer; To test whether your jvm 
 
 ## step 1 
 >
- sudo  perf record -F 99 -p 41769 -- sleep 30;
+ sudo  perf record -F 99 -p 41769 -- sleep 30
 
 ## step 2
 >
