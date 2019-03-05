@@ -22,3 +22,20 @@ sudo perf script |./FlameGraph/stackcollapse-perf.pl --all | ./FlameGraph/flameg
 or
 
 sudo perf script | ./FlameGraph/pkgsplit-perf.pl| ./FlameGraph/flamegraph.pl > out1.svg
+
+## Error solve
+打开jmaps文件，可以看到如下代码：
+```
+AGENT_HOME=${AGENT_HOME:-/usr/lib/jvm/perf-map-agent} # from https://github.com/jvm-profiling-tools/perf-map-agent
+```
+需要手动将AGENT_HOME替换为刚才编译后的per-map-agent/out/目录。
+
+
+执行./jmaps脚本出错，ERROR: not root user? exiting...
+这是因为当前用户不是root, 直接注释掉jmaps脚本中的如下代码即可：
+```
+if [[ "$USER" != root ]]; then
+    	echo "ERROR: not root user? exiting..."
+    	exit
+fi
+```
