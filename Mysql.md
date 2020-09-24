@@ -17,6 +17,12 @@ index structure
 
 The persistent B-tree cursor structure
 
+## change buffer
+
+https://dev.mysql.com/doc/refman/8.0/en/innodb-change-buffer.html
+
+
+
 ## dict_table_t
 
 Data structure for a database table
