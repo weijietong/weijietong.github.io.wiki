@@ -17,6 +17,12 @@ index structure
 
 The persistent B-tree cursor structure
 
+## btr_cur_t
+
+the b-tree cursor
+
+
+
 ## [double write](innodb-doubleWrite)
 
 
