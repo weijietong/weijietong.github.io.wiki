@@ -21,6 +21,8 @@ The persistent B-tree cursor structure
 
 the b-tree cursor
 
+## rtr_info_t
+
 
 
 ## [double write](innodb-doubleWrite)
