@@ -14,3 +14,5 @@ https://blog.jetbrains.com/clion/2020/03/openjdk-with-clion/
 ## [method dispatch](https://shipilev.net/blog/2015/black-magic-method-dispatch/)
 
 ## [GC ](https://shipilev.net/jvm/diy-gc/)
+
+## [method interpreter 2 compile](control-flow)
