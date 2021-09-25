@@ -11,3 +11,5 @@
 [Parallel Interval Join](http://vldb.org/pvldb/vol10/p1346-bouros.pdf)
 
 [Group Join](http://www.vldb.org/pvldb/vol4/p843-moerkotte.pdf)
+
+[Block Quick Join](https://arxiv.org/pdf/1604.06697.pdf)
