@@ -16,3 +16,5 @@
 
 [Optimistically Compressed Hash Tables & Strings in the
 USSR](https://t1mm3.github.io/assets/papers/record21.pdf)
+
+[Charting the Design Space of Query Execution using VOILA](https://t1mm3.github.io/assets/slides/adms21.pdf)
