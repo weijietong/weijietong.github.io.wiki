@@ -13,3 +13,6 @@
 [Group Join](http://www.vldb.org/pvldb/vol4/p843-moerkotte.pdf)
 
 [Block Quick Join](https://arxiv.org/pdf/1604.06697.pdf)
+
+[Optimistically Compressed Hash Tables & Strings in the
+USSR](https://t1mm3.github.io/assets/papers/record21.pdf)
