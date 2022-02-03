@@ -19,6 +19,8 @@
 
 * CPU intra-stage parallelism :  CPU superscalar, multiple copies of certain (pipeline) units that can be active simutaneously.
 
+* Three aspects that dertermine the memory access costs: latency, bandwidth, TLB.
+
 
 
 
