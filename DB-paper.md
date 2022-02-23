@@ -21,6 +21,13 @@
 
 * Three aspects that dertermine the memory access costs: latency, bandwidth, TLB.
 
+## Performance-Optimal Filtering: Bloom Overtakes Cuckoo at High Throughput
+
+(https://www.vldb.org/pvldb/vol12/p502-lang.pdf)
+* the more hash functions, the higher tl but typically the lower f
+* the larger the size, the lower f becomes, but due to more cache and TLB misses, tl may increase
+* If the filter size is set too small, the bitvector of a Bloom filter gets “overly populated” and f increases. On the other hand, if the size chosen is too large, cache miss probability increases, making lookups more expensive
+
 
 
 
