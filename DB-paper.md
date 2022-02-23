@@ -15,6 +15,8 @@
 
 * CPUs get more powerful not only through ever higher cpu clock speeds but also due to increasing parallelism inside the cpu internal.
 
+* Integer division is one of the slowest instructions on most CPUs e.g. on current x64 CPUs a 64-bit integer division has a latency of up to 90 clock cycles whereas a multiplication has a latency of only 3 clock cycles.
+
 * CPU inter-stage parallelism : CPU intruction pipeline.
 
 * CPU intra-stage parallelism :  CPU superscalar, multiple copies of certain (pipeline) units that can be active simutaneously.
