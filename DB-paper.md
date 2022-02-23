@@ -28,6 +28,13 @@
 * the larger the size, the lower f becomes, but due to more cache and TLB misses, tl may increase
 * If the filter size is set too small, the bitvector of a Bloom filter gets “overly populated” and f increases. On the other hand, if the size chosen is too large, cache miss probability increases, making lookups more expensive
 
+consider four dimension:
+
+* the precision given by the false-positive rate f
+* the space efficiency (i.e., the memory footprint)
+* the computational efficiency, which refers to the CPU work of lookups
+* the memory bandwidth efficiency
+
 
 
 
