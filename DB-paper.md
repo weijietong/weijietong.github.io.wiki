@@ -37,6 +37,10 @@ consider four dimension:
 
 * a cache line is the unit of memory transfer 
 
+parition the blocked bloom filter has two advantages:
+* It reduces the number of required hash bits and therefore reduces computation efforts caused by hashing
+* It can change the random access within a block to a sequential access pattern which greatly improves CPU efficiency
+
 
 
 
