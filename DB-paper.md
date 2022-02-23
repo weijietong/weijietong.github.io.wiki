@@ -35,6 +35,8 @@ consider four dimension:
 * the computational efficiency, which refers to the CPU work of lookups
 * the memory bandwidth efficiency
 
+* a cache line is the unit of memory transfer 
+
 
 
 
