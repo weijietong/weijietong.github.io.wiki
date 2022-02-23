@@ -43,6 +43,8 @@ parition the blocked bloom filter has two advantages:
 * It reduces the number of required hash bits and therefore reduces computation efforts caused by hashing
 * It can change the random access within a block to a sequential access pattern which greatly improves CPU efficiency
 
+* Integer division is one of the slowest instructions on most CPUs e.g. on current x64 CPUs a 64-bit integer division has a latency of up to 90 clock cycles whereas a multiplication has a latency of only 3 clock cycles.
+
 
 
 
