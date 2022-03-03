@@ -60,6 +60,14 @@ https://sigmodrecord.org/publications/sigmodRecord/2103/pdfs/16_och-gubner.pdf
 * systems that support parallel and distributed execution, including those designed or optimized for the cloud, face the problem that bulk loading or updating tables in parallel would require continuous synchronization in order to maintain a consistent global dictionary
 *  dictionaries incur significant overhead for inserts, updates, and deletes in effect they are a mandatory secondary index on every string column
 
+#### USSR Data Structure Details
+
+*  USSR implementation limits its capacity to 768 kB: it consists of a hash table (256 kB) and a data region (512 kB)
+
+* The 512 kB data region starts at a self-aligned memory address (i.e., the pointer has 0s in its lowest 19 bits).
+* The self-aligned memory address guarantees that all pointers inside the data region start with the same 45-bit prefix. This allows to very eciently test whether a string pointer points inside the USSR (by applying a mask)
+* The data region stores the string data and materializes the string’s hash value just before it
+* The data region stores the string data and materializes the string’s hash value just before it. These numbers are stored aligned, so the data region effectively consists of 64k slots of 8 bytes where a string can start. Given that each string takes at least two slots (one for the hash and one for the string) the USSR can contain maximally 32k strings
 
 
 
