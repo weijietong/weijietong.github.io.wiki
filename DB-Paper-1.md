@@ -69,6 +69,8 @@ https://sigmodrecord.org/publications/sigmodRecord/2103/pdfs/16_och-gubner.pdf
 * The data region stores the string data and materializes the string’s hash value just before it
 * The data region stores the string data and materializes the string’s hash value just before it. These numbers are stored aligned, so the data region effectively consists of 64k slots of 8 bytes where a string can start. Given that each string takes at least two slots (one for the hash and one for the string) the USSR can contain maximally 32k strings
 
+* there is a fast linear probing hash table, consisting of 64k 4-byte buckets. Each bucket consists of a 16-bit hash extract and a 16-bit slot number that points into the data region to the start of the string. The lowest 16-bits of the string hash are used for locating the bucket, and the next 16-bits are the extract used to quickly identify collisions. The load factor is always below 50% (64k buckets for at most 32k strings).
+
 
 
 
