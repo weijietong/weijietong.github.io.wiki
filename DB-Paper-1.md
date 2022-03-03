@@ -50,6 +50,16 @@ parition the blocked bloom filter has two advantages:
 
 https://sigmodrecord.org/publications/sigmodRecord/2103/pdfs/16_och-gubner.pdf
 
+* The Unique Strings Self-aligned Region (USSR) accelerates handling frequently occurring strings, which are widespread in real-world data sets, by creating an on-the-fly dictionary of the most frequent strings. This allows executing many string operations with integer logic and reduces memory pressure
+* In contrast to the heap, all strings within the USSR are known to be unique, which enables fast operations on these strings
+* To make it cache resident and ecient, the USSR has a limited size. Once it is full, strings need to be allocated on the heap as usual. 
+
+Global Dictionaries Cons
+* because random access to the dictionaries is common, the dictionaries must fully reside in main memory. For systems that must manage data sets larger than main memory (e.g. analytical column stores), this is a major problem
+
+* systems that support parallel and distributed execution, including those designed or optimized for the cloud, face the problem that bulk loading or updating tables in parallel would require continuous synchronization in order to maintain a consistent global dictionary
+*  dictionaries incur significant overhead for inserts, updates, and deletes in effect they are a mandatory secondary index on every string column
+
 
 
 
