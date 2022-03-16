@@ -21,3 +21,7 @@ https://hstore.cs.brown.edu/papers/voltdb-recovery.pdf
 * Database systems typically rely on a recovery subsystem to ensure the durability of committed transactions. If the database crashes while some transactions are in-flight, a recovery phase ensures that updates made by transactions that committed pre-crash are reflected in the database after recovery, and that updates performed by uncommitted transactions are not reflected in the database state.
 
 * The gold standard for recovery is write-ahead logging during transaction execution, with crash recovery using a combination of logical UNDO and physical REDO, exemplified by systems like ARIES [20]. In a conventional logging system like ARIES, before a modification to a database page is propagated to disk, a log entry containing an image of the modified data in the page before and after the operation is logged. Additionally,the system ensures that the tail of the log is on disk before a commit returns. This makes it possible to provide the durability guarantees described above
+
+## LeanStore: In-Memory Data Management Beyond Main Memory
+https://db.in.tum.de/~leis/papers/leanstore.pdf
+
