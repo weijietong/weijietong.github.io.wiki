@@ -1,9 +1,13 @@
 ## Efficiently Compiling Efficient Query Plans for Modern Hardware
 https://www.vldb.org/pvldb/vol4/p539-neumann.pdf
 
-#### volcano iterate model bad points：
+#### volcano iterate model drawbacks：
 * the next function will be called for every single tuple produced as intermediate or final result, i.e., millions of times
 * the call to next is usually a virtual call or a call via a function pointer，  Consequently, the call is even more expensive than
 a regular call and degrades the branch prediction of modern.
 * this model often results in poor code locality and complex book-keeping
+
+#### block oriented iterate model drawbacks:
+*  it eliminates a major strength of the iterator model, namely the ability to pipeline data. Pipelining means that an operator can pass data to its parent operator without copying or otherwise materializing the data. 
+* When producing more than one tuple during a call this pure pipelining usually cannot be used any more, as the tuples have to be materialized somewhere to be accessible This materialization has other advantages like allowing for vectorized operations, but in general the lack of pipelining is very unfortunate as it consumes more memory bandwidth
 
