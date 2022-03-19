@@ -22,4 +22,6 @@ a regular call and degrades the branch prediction of modern.
 
 * The classical iterator model is clearly ill-suited for this, as tuples are passed via function calls to arbitrary functions – which always results in evicting the register contents.
 
+* we have very good code locality as small code fragments are working on large amounts of data in tight loops.
+
 
