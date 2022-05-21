@@ -6,3 +6,10 @@ https://www.vldb.org/pvldb/vol10/p781-Wu.pdf
 #### Timestamp Ordering (MVTO)
 
 
+
+## An Evaluation of Distributed Concurrency Control
+https://db.cs.cmu.edu/papers/2017/p553-harding.pdf
+
+
+
+
