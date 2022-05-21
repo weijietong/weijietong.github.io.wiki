@@ -1,19 +1,6 @@
 Welcome to the weijietong.github.io wiki!
 
-
-
-
-
-
-
-
-
-##
-
-
-
-
-
+## [DB Papers](https://github.com/weijietong/weijietong.github.io/wiki/DB_Paper)
 
 ## [Tool](Tool)
 
@@ -30,6 +17,4 @@ Welcome to the weijietong.github.io wiki!
 ## [Druid](https://github.com/weijietong/druid/wiki)
 
 ## [Mysql](Mysql)
-
-## [DB Paper]()
 
